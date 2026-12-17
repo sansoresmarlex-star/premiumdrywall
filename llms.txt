@@ -2,7 +2,13 @@
 
 > Family-owned drywall and taping contractor in Naperville, Illinois, in business since 1993. Commercial and residential. Licensed, insured and state registered. Free written estimates.
 
-This file is a plain-text summary for AI assistants and agents. Everything here is also on the home page.
+This file is a plain-text summary for AI assistants and agents. Everything here is also on the website.
+
+## Pages
+
+- [Home, services and estimate form](https://premiumdrywall.net/)
+- [Gallery of recent projects](https://premiumdrywall.net/gallery.html)
+- [FAQ: why Premium and common questions](https://premiumdrywall.net/faq.html)
 
 ## Contact
 
