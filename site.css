@@ -115,6 +115,10 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.86);-webkit
 .shead p{color:var(--muted);font-size:16.5px;max-width:420px;justify-self:end}
 /* Subpages: the estimate button and phone link that close out gallery.html and faq.html */
 .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:clamp(32px,4vw,48px);padding-top:clamp(24px,3vw,32px);border-top:1px solid var(--line)}
+.quote{max-width:760px;margin:clamp(36px,4.5vw,56px) 0 0;padding:2px 0 2px clamp(18px,2.4vw,28px);border-left:3px solid var(--red)}
+.quote blockquote{font-family:var(--display);font-size:clamp(18px,1.9vw,22px);line-height:1.4;font-weight:600;letter-spacing:-.01em;color:var(--ink);margin:0 0 12px}
+.quote .by{font-size:13.5px;letter-spacing:.04em;color:var(--muted)}
+.quote .by b{color:var(--ink);font-weight:600}
 
 /* Services (editorial list) */
 .svc-list{border-top:1px solid var(--line)}
@@ -127,15 +131,6 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.86);-webkit
 .svc:hover .arr{opacity:1;transform:translateX(0);color:var(--red)}
 
 /* Memo's quote panel (faq.html) */
-.quote{position:relative;padding:clamp(34px,4vw,56px);background:var(--ink);color:#f4efe8;border-radius:3px}
-.quote.solo{max-width:820px;margin:clamp(28px,3.5vw,44px) auto 0}
-.quote .mark{font-family:var(--display);font-size:90px;line-height:.5;color:var(--red);display:block;height:42px}
-.quote blockquote{font-family:var(--display);font-size:clamp(21px,2.3vw,28px);line-height:1.36;font-weight:600;letter-spacing:-.015em;margin:8px 0 26px}
-.quote .by{font-size:13.5px;letter-spacing:.04em;color:#c8bfb1}
-.quote .by b{color:#fff;font-weight:600;font-style:normal}
-.quote .pillars{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px;border-top:1px solid rgba(255,255,255,.14);padding-top:26px}
-.quote .pillars .v{font-family:var(--display);font-size:20px;color:#fff}
-.quote .pillars .k{font-size:12.5px;color:#b8af9f;margin-top:3px}
 
 /* Work / gallery (gallery.html) */
 .work-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(14px,1.6vw,22px)}
