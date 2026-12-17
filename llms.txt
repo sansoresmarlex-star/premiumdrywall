@@ -7,7 +7,6 @@ This file is a plain-text summary for AI assistants and agents. Everything here 
 ## Pages
 
 - [Home, services and estimate form](https://premiumdrywall.net/)
-- [Gallery of recent projects](https://premiumdrywall.net/gallery.html)
 - [FAQ: why Premium and common questions](https://premiumdrywall.net/faq.html)
 
 ## Contact

@@ -13,6 +13,15 @@
   var yr=document.getElementById('year');
   if(yr) yr.textContent=new Date().getFullYear();
 
+  // Floating call button: hidden until the visitor scrolls ~300px, so it never covers
+  // the hero text at load. It is position:fixed, so showing it moves nothing.
+  var fab=document.querySelector('.fab');
+  if(fab){
+    var fabCheck=function(){ fab.classList.toggle('wait',(window.scrollY||window.pageYOffset)<300); };
+    fabCheck();
+    window.addEventListener('scroll',fabCheck,{passive:true});
+  }
+
   // Landing page only: mark the nav link for the section being read (aria-current="location",
   // styled in site.css). Only in-page links (#id) whose section exists are watched; links to
   // other pages are left alone, and so is a link already marked aria-current="page".
