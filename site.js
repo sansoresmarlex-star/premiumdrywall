@@ -73,6 +73,10 @@
   if(sn && location.search.indexOf('sent=1')>-1){
     sn.classList.add('show');
     try{ history.replaceState(null,'',location.pathname+'#contact'); }catch(e){}
+    // Do not rely on the browser's #contact jump: on a phone it can land short of the note
+    // (the page is still laying out), and the customer never sees the confirmation.
+    var showSent=function(){ try{ sn.scrollIntoView({block:'center',behavior:'instant'}); }catch(e){ sn.scrollIntoView(); } };
+    showSent(); window.addEventListener('load',showSent);
   }
 
   // Estimate form photo uploader
