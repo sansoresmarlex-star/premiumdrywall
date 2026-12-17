@@ -304,6 +304,9 @@ form label{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppe
 form input,form select,form textarea{width:100%;border:0;border-bottom:1.5px solid var(--line-2);background:transparent;padding:9px 0;font-family:var(--sans);font-size:16px;color:var(--ink);transition:border-color .2s}
 form input::placeholder,form textarea::placeholder{color:var(--muted)} /* the form sits on --bg, where --muted-2 fails AA */
 form input:focus,form select:focus,form textarea:focus{outline:0;border-color:var(--red)}
+/* Brief flash on the service dropdown after a service row is tapped, so the pick is noticed */
+@keyframes picked{from{background-color:#fbe3e5}to{background-color:transparent}}
+form select.picked{animation:picked 1.8s ease-out}
 form textarea{resize:vertical;min-height:84px}
 form select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23bf1722' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 2px center}
 form .btn{margin-top:8px}
@@ -488,17 +491,17 @@ footer{background:var(--ink);color:#c8bfb1;padding:clamp(56px,7vw,84px) 0 34px;f
       <p>Drywall repair, build-outs, new construction. No job is too big or too small, and one crew handles the whole thing, commercial or residential.</p>
     </div>
     <div class="svc-list">
-      <a class="svc" href="#contact" data-service="Drywall &amp; Taping"><span class="idx">01</span><h3>Drywall &amp; Taping</h3><p>Expert hanging, three-coat taping, and drywall repair for a smooth, paint-ready finish.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
-      <a class="svc" href="#contact" data-service="Light Metal Framing"><span class="idx">02</span><h3>Light Metal Framing</h3><p>Steel stud framing systems, straight and square, built to code.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
-      <a class="svc" href="#contact" data-service="Acoustical Ceiling"><span class="idx">03</span><h3>Acoustical Ceilings</h3><p>Drop ceilings and suspended systems for offices, retail and other commercial spaces.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
-      <a class="svc" href="#contact" data-service="Insulation"><span class="idx">04</span><h3>Insulation</h3><p>Thermal and acoustic insulation. Keeps the heat in and the noise down.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
-      <a class="svc" href="#contact" data-service="Architectural / Specialty Drywall"><span class="idx">05</span><h3>Architectural &amp; Specialty Drywall</h3><p>Curved walls, soffits, coffers, bulkheads and custom suspended details.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
-      <a class="svc" href="#contact" data-service="Hollow Metal Frames &amp; Doors"><span class="idx">06</span><h3>Hollow Metal Frames &amp; Doors</h3><p>Commercial-grade hollow metal door frames and doors, supplied &amp; installed.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
-      <a class="svc" href="#contact" data-service="FRP Panels"><span class="idx">07</span><h3>FRP Panels</h3><p>Fiberglass reinforced panels for walls that get washed down.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
-      <a class="svc" href="#contact" data-service="Plaster / Metal Lath"><span class="idx">08</span><h3>Plaster &amp; Metal Lath</h3><p>Traditional plaster and metal lath work, plus seamless texture and repairs.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
-      <a class="svc" href="#contact" data-service="Demolition"><span class="idx">09</span><h3>Demolition</h3><p>Interior tear-outs, back to the studs and ready for the rebuild.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
-      <a class="svc" href="#contact" data-service="Junk Removal"><span class="idx">10</span><h3>Junk Removal</h3><p>Debris and old material hauled off the site and disposed of.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
-      <a class="svc" href="#contact" data-service="Snow Plowing / Snow Removal"><span class="idx">11</span><h3>Commercial Snow Plowing &amp; Residential Snow Removal</h3><p>Seasonal snow and ice management. Commercial lots and walks, residential drives and sidewalks. Same reliable crew, year-round.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
+      <a class="svc" href="#estimateForm" data-service="Drywall &amp; Taping"><span class="idx">01</span><h3>Drywall &amp; Taping</h3><p>Expert hanging, three-coat taping, and drywall repair for a smooth, paint-ready finish.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
+      <a class="svc" href="#estimateForm" data-service="Light Metal Framing"><span class="idx">02</span><h3>Light Metal Framing</h3><p>Steel stud framing systems, straight and square, built to code.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
+      <a class="svc" href="#estimateForm" data-service="Acoustical Ceiling"><span class="idx">03</span><h3>Acoustical Ceilings</h3><p>Drop ceilings and suspended systems for offices, retail and other commercial spaces.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
+      <a class="svc" href="#estimateForm" data-service="Insulation"><span class="idx">04</span><h3>Insulation</h3><p>Thermal and acoustic insulation. Keeps the heat in and the noise down.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
+      <a class="svc" href="#estimateForm" data-service="Architectural / Specialty Drywall"><span class="idx">05</span><h3>Architectural &amp; Specialty Drywall</h3><p>Curved walls, soffits, coffers, bulkheads and custom suspended details.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
+      <a class="svc" href="#estimateForm" data-service="Hollow Metal Frames &amp; Doors"><span class="idx">06</span><h3>Hollow Metal Frames &amp; Doors</h3><p>Commercial-grade hollow metal door frames and doors, supplied &amp; installed.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
+      <a class="svc" href="#estimateForm" data-service="FRP Panels"><span class="idx">07</span><h3>FRP Panels</h3><p>Fiberglass reinforced panels for walls that get washed down.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
+      <a class="svc" href="#estimateForm" data-service="Plaster / Metal Lath"><span class="idx">08</span><h3>Plaster &amp; Metal Lath</h3><p>Traditional plaster and metal lath work, plus seamless texture and repairs.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
+      <a class="svc" href="#estimateForm" data-service="Demolition"><span class="idx">09</span><h3>Demolition</h3><p>Interior tear-outs, back to the studs and ready for the rebuild.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
+      <a class="svc" href="#estimateForm" data-service="Junk Removal"><span class="idx">10</span><h3>Junk Removal</h3><p>Debris and old material hauled off the site and disposed of.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
+      <a class="svc" href="#estimateForm" data-service="Snow Plowing / Snow Removal"><span class="idx">11</span><h3>Commercial Snow Plowing &amp; Residential Snow Removal</h3><p>Seasonal snow and ice management. Commercial lots and walks, residential drives and sidewalks. Same reliable crew, year-round.</p><span class="arr"><svg class="ic" aria-hidden="true" width="22" height="22" stroke-width="1.8"><use href="#i-arrow"/></svg></span></a>
     </div>
   </div>
 </section>
@@ -764,7 +767,12 @@ footer{background:var(--ink);color:#c8bfb1;padding:clamp(56px,7vw,84px) 0 34px;f
     }
   }
   document.querySelectorAll('.svc[data-service]').forEach(function(a){
-    a.addEventListener('click',function(){ pickService(a.getAttribute('data-service')); });
+    // The row links to the form itself (#estimateForm), not the top of the contact section,
+    // so on a phone the picked service is on screen when the scroll ends.
+    a.addEventListener('click',function(){
+      pickService(a.getAttribute('data-service'));
+      svcSel.classList.remove('picked'); void svcSel.offsetWidth; svcSel.classList.add('picked');
+    });
   });
   try{ pickService(new URLSearchParams(location.search).get('service')); }catch(e){}
 
