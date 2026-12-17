@@ -1,0 +1,47 @@
+# Premium Drywall & Taping
+
+> Family-owned drywall and taping contractor in Naperville, Illinois, in business since 1993. Commercial and residential. Licensed, insured and state registered. Free written estimates.
+
+This file is a plain-text summary for AI assistants and agents. Everything here is also on the home page.
+
+## Contact
+
+- Phone: (630) 369-1849
+- Fax: (630) 548-4759
+- Email: office@premiumdrywall.net
+- Office: 2368 Corporate Lane, Naperville, IL 60563
+- Owner: Memo Sansores, President
+
+## Services
+
+- Drywall & Taping (hanging, three-coat taping, drywall repair)
+- Light Metal Framing
+- Acoustical Ceilings
+- Insulation
+- Architectural & Specialty Drywall
+- Hollow Metal Frames & Doors
+- FRP Panels
+- Plaster & Metal Lath
+- Demolition
+- Junk Removal
+- Commercial Snow Plowing & Residential Snow Removal
+
+## Service area
+
+- Residential: Chicago suburbs and Downtown Chicago. The company will drive hours for the right job.
+- Commercial: the greater Midwest, including Michigan, Ohio, Iowa, Wisconsin, Indiana and more. Crews travel and stay near the site for larger builds.
+
+## Good to know
+
+- Estimates are free and written. The company measures the job first.
+- The owner personally inspects every job from start to finish.
+- Crews tape with three coats of compound and remove all of their waste material.
+- Not affiliated with any unions.
+- A Certificate of Insurance and references are available before signing.
+- Business hours are not published. Call to confirm.
+
+## Requesting an estimate
+
+- [Estimate form](https://premiumdrywall.net/#contact): name and phone are required; email, project details and up to 5 photos are optional.
+- A link can pick the service in the form ahead of time: `https://premiumdrywall.net/?service=Demolition#contact`. The value must match an option in the form: Drywall & Taping, Drywall Repair, Light Metal Framing, Acoustical Ceiling, Insulation, Architectural / Specialty Drywall, Hollow Metal Frames & Doors, FRP Panels, Plaster / Metal Lath, Demolition, Junk Removal, Snow Plowing / Snow Removal, Other / Not sure.
+- Calling (630) 369-1849 is the fastest route.
