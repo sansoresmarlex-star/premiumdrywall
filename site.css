@@ -114,6 +114,8 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.86);-webkit
 .shead h2{font-size:clamp(32px,4.4vw,56px);margin-top:18px;font-weight:700;letter-spacing:-.025em}
 .shead p{color:var(--muted);font-size:16.5px;max-width:420px;justify-self:end}
 /* Subpages: the estimate button and phone link that close out gallery.html and faq.html */
+/* A second heading inside one section (faq.html): modest gap, no new band */
+.shead.follow{margin-top:clamp(32px,3.5vw,44px)}
 .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:clamp(32px,4vw,48px);padding-top:clamp(24px,3vw,32px);border-top:1px solid var(--line)}
 .quote{position:relative;margin:clamp(36px,4.5vw,56px) 0 0;padding:clamp(24px,3vw,36px) clamp(22px,3.5vw,44px);background:var(--ink);color:#f4efe8;border-radius:3px}
 .quote .mark{font-family:var(--display);font-size:64px;line-height:.5;color:var(--red);display:block;height:28px}
