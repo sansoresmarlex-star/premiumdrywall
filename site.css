@@ -79,7 +79,7 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.86);-webkit
 .menu-toggle span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;transition:.25s}
 
 /* Hero */
-.hero{padding:clamp(28px,3.5vw,44px) 0 clamp(36px,4.5vw,56px);position:relative;overflow:hidden}
+.hero{padding:clamp(28px,3.5vw,44px) 0 clamp(28px,3vw,40px);position:relative;overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,5vw,72px);align-items:center}
 .hero h1{font-size:clamp(34px,5vw,58px);font-weight:800;line-height:1.02;margin:18px 0 0;letter-spacing:-.03em;text-wrap:balance}
 .hero h1 .red{color:var(--red)}
@@ -103,21 +103,23 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.86);-webkit
 
 /* Marquee credibility strip */
 .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg)}
-.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:16px clamp(22px,4vw,52px);padding-top:clamp(24px,3vw,30px);padding-bottom:clamp(24px,3vw,30px)}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:16px clamp(22px,4vw,52px);padding-top:clamp(18px,2vw,22px);padding-bottom:clamp(18px,2vw,22px)}
 .strip span{font-size:13.5px;font-weight:500;color:var(--ink-2);display:flex;align-items:center;gap:10px}
 .strip span svg{color:var(--red);flex:0 0 auto}
 
 /* Section scaffold */
-.section{padding:clamp(48px,6vw,80px) 0}
+.section{padding:clamp(32px,4vw,52px) 0}
+/* Short pages: the first section sits close under the sticky header, the last one close to the footer */
+main > .section:first-child{padding-top:clamp(28px,3.5vw,44px)}
 .section.alt{background:var(--bg)}
-.shead{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:end;margin-bottom:clamp(28px,3.5vw,44px)}
+.shead{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:end;margin-bottom:clamp(22px,2.8vw,34px)}
 .shead h2{font-size:clamp(32px,4.4vw,56px);margin-top:18px;font-weight:700;letter-spacing:-.025em}
 .shead p{color:var(--muted);font-size:16.5px;max-width:420px;justify-self:end}
 /* Subpages: the estimate button and phone link that close out gallery.html and faq.html */
 /* A second heading inside one section (faq.html): modest gap, no new band */
 .shead.follow{margin-top:clamp(32px,3.5vw,44px)}
-.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:clamp(32px,4vw,48px);padding-top:clamp(24px,3vw,32px);border-top:1px solid var(--line)}
-.quote{position:relative;margin:clamp(36px,4.5vw,56px) 0 0;padding:clamp(24px,3vw,36px) clamp(22px,3.5vw,44px);background:var(--ink);color:#f4efe8;border-radius:3px}
+.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:clamp(24px,3vw,32px);padding-top:clamp(20px,2.4vw,26px);border-top:1px solid var(--line)}
+.quote{position:relative;margin:clamp(28px,3.5vw,40px) 0 0;padding:clamp(24px,3vw,36px) clamp(22px,3.5vw,44px);background:var(--ink);color:#f4efe8;border-radius:3px}
 .quote .mark{font-family:var(--display);font-size:64px;line-height:.5;color:var(--red);display:block;height:28px}
 .quote blockquote{font-family:var(--display);font-size:clamp(18px,1.9vw,23px);line-height:1.38;font-weight:600;letter-spacing:-.01em;margin:6px 0 14px;max-width:880px}
 .quote .by{font-size:13.5px;letter-spacing:.04em;color:#c8bfb1}
@@ -176,7 +178,7 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.86);-webkit
 /* Contact */
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,84px)}
 .contact-grid h2{font-size:clamp(34px,4.4vw,58px);letter-spacing:-.02em;margin:16px 0 22px}
-.contact-grid .intro{color:var(--ink-2);font-size:16.5px;max-width:430px;margin-bottom:38px}
+.contact-grid .intro{color:var(--ink-2);font-size:16.5px;max-width:430px;margin-bottom:28px}
 address{font-style:normal}
 .cdetail{display:grid;gap:2px;margin-bottom:26px}
 .cdetail .k{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
@@ -220,14 +222,14 @@ form label .opt{font-weight:400;letter-spacing:0;text-transform:none;color:var(-
 .sent-note b{font-weight:600}
 
 /* Footer */
-footer{background:var(--ink);color:#c8bfb1;padding:clamp(56px,7vw,84px) 0 34px;font-size:14.5px}
-.foot-top{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px;padding-bottom:42px;border-bottom:1px solid rgba(255,255,255,.12)}
+footer{background:var(--ink);color:#c8bfb1;padding:clamp(36px,4vw,52px) 0 26px;font-size:14.5px}
+.foot-top{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.12)}
 .foot-brand .wm{font-family:var(--display);font-size:24px;color:#fff;font-weight:600;margin-bottom:14px}
 .foot-brand p{max-width:340px;color:#b0a797;line-height:1.6}
 .foot-col h3{font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#8f877a;margin-bottom:16px;font-weight:600}
 .foot-col a,.foot-col span{display:block;color:#d7cfc2;margin-bottom:11px;transition:color .15s}
 .foot-col a:hover{color:#fff}
-.foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:26px;font-size:12.5px;color:#8f877a}
+.foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:20px;font-size:12.5px;color:#8f877a}
 
 /* Floating call (mobile) */
 .fab{display:none}
@@ -247,10 +249,10 @@ footer{background:var(--ink);color:#c8bfb1;padding:clamp(56px,7vw,84px) 0 34px;f
   .nav-links,.nav-phone{display:none}
   .menu-toggle{display:block}
   .nav-links.open{display:flex;flex-direction:column;align-items:flex-start;position:absolute;top:78px;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);padding:22px var(--gut);gap:20px}
-  .hero-grid{grid-template-columns:1fr;gap:48px}
+  .hero-grid{grid-template-columns:1fr;gap:32px}
   .hero-fig{max-width:440px}
   .badge{left:0;right:auto}
-  .contact-grid{grid-template-columns:1fr;gap:44px}
+  .contact-grid{grid-template-columns:1fr;gap:30px}
   .why-grid{grid-template-columns:1fr}
   .foot-top{grid-template-columns:1fr 1fr}
   .work-grid{grid-template-columns:repeat(4,1fr)}
